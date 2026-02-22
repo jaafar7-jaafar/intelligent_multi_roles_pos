@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "tableId": 2,
+    "tableName": "Table 2",
+    "waiter": "John Waiter",
+    "status": "ready",
+    "items": [
+      { "menuItemId": 7, "name": "Classic Burger", "quantity": 2, "price": 13.99, "notes": "" },
+      { "menuItemId": 17, "name": "Fresh Lemonade", "quantity": 2, "price": 4.99, "notes": "No ice" }
+    ],
+    "total": 37.96,
+    "createdAt": "2024-01-15T10:30:00"
+  },
+  {
+    "id": 2,
+    "tableId": 4,
+    "tableName": "Table 4",
+    "waiter": "John Waiter",
+    "status": "preparing",
+    "items": [
+      { "menuItemId": 10, "name": "Margherita Pizza", "quantity": 1, "price": 14.99, "notes": "Extra cheese" },
+      { "menuItemId": 5, "name": "Beef Steak", "quantity": 2, "price": 28.99, "notes": "Medium rare" },
+      { "menuItemId": 18, "name": "Iced Coffee", "quantity": 3, "price": 5.99, "notes": "" }
+    ],
+    "total": 90.94,
+    "createdAt": "2024-01-15T11:00:00"
+  },
+  {
+    "id": 3,
+    "tableId": 7,
+    "tableName": "Table 7",
+    "waiter": "John Waiter",
+    "status": "pending",
+    "items": [
+      { "menuItemId": 13, "name": "Spaghetti Carbonara", "quantity": 2, "price": 15.99, "notes": "" },
+      { "menuItemId": 15, "name": "Chocolate Cake", "quantity": 2, "price": 7.99, "notes": "Birthday candles please" }
+    ],
+    "total": 47.96,
+    "createdAt": "2024-01-15T11:15:00"
+  },
+  {
+    "id": 4,
+    "tableId": 10,
+    "tableName": "Table 10",
+    "waiter": "John Waiter",
+    "status": "pending",
+    "items": [
+      { "menuItemId": 4, "name": "Grilled Chicken", "quantity": 1, "price": 18.99, "notes": "" },
+      { "menuItemId": 1, "name": "Garden Salad", "quantity": 1, "price": 8.99, "notes": "Dressing on the side" }
+    ],
+    "total": 27.98,
+    "createdAt": "2024-01-15T11:20:00"
+  }
+]

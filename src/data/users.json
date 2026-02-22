@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Admin User",
+    "email": "admin@demo.com",
+    "password": "123456",
+    "role": "admin",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "John Waiter",
+    "email": "waiter@demo.com",
+    "password": "123456",
+    "role": "waiter",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Mike Kitchen",
+    "email": "kitchen@demo.com",
+    "password": "123456",
+    "role": "kitchen",
+    "active": true
+  }
+]

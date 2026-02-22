@@ -1,0 +1,5 @@
+# Files and folders that should NOT be pushed to GitHub
+
+node_modules/   # Contains thousands of library files - too large
+.env            # Contains secret passwords - never share this!
+*.log           # Log files - not needed in version control
